@@ -1,4 +1,3 @@
-### Hi there 🤠
-- I work on anything and everything if it sounds interesting really
-- 📫 How to reach me: pasinha@ucsc.edu
+tell me something cool
 
+find out what I'm up to [itspakhi.com](itspakhi.com) or reach me at pasinha@ucsc.edu
